@@ -1,0 +1,121 @@
+body {
+    background-color: #f1f5f9; 
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    transition: background-color 0.3s ease;
+}
+
+.tarjeta {
+    background-color: #ffffff;
+    width: 300px;
+    padding: 32px;
+    border-radius: 20px;
+    border: 1px solid #e2e8f0; 
+    box-shadow: 0 12px 30px -5px rgba(15, 23, 42, 0.08);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.foto {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #e0e7ff;
+}
+
+/* Textos */
+h1 {
+    font-size: 22px;
+    margin: 16px 0 4px;
+    color: #0f172a; 
+    letter-spacing: -0.5px; 
+}
+
+.rol {
+    color: #4f46e5;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.bio {
+    color: #64748b; 
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 26px;
+}
+
+/* Botones */
+.boton {
+    display: block;
+    background-color: #4f46e5; 
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+
+    width: 100%;
+    border: none;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.boton:hover {
+    background-color: #4338ca;
+    transform: translateY(-1px); 
+}
+
+.secundario {
+    background-color: #f1f5f9;
+    color: #334155;
+}
+
+.secundario:hover {
+    background-color: #e2e8f0;
+}
+
+
+body.oscuro {
+    background-color: #090d16; 
+}
+
+body.oscuro .tarjeta {
+    background-color: #111827; 
+    border: 1px solid #1f2937; 
+    box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.6);
+}
+
+body.oscuro .foto {
+    border-color: #312e81;
+}
+
+body.oscuro h1 {
+    color: #f8fafc;
+}
+
+body.oscuro .rol {
+    color: #818cf8; 
+}
+
+body.oscuro .bio {
+    color: #94a3b8;
+}
+
+body.oscuro .secundario {
+    background-color: #1f2937;
+    color: #e2e8f0;
+}
+
+body.oscuro .secundario:hover {
+    background-color: #374151;
+}
